@@ -168,7 +168,7 @@ export const newsTools = [
         const { limit, source } = params;
         let endpoint = `/api/news?limit=${limit}`;
         if (source) {
-          endpoint += `&source=${source}`;
+          endpoint += `&source=${encodeURIComponent(source)}`;
         }
 
         const data = await fetchNews(endpoint);

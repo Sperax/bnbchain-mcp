@@ -71,7 +71,7 @@ export function registerNewsTools(server: McpServer) {
       try {
         let endpoint = `/api/news?limit=${limit}`
         if (source) {
-          endpoint += `&source=${source}`
+          endpoint += `&source=${encodeURIComponent(source)}`
         }
         const data: NewsResponse = await fetchNews(endpoint)
 
