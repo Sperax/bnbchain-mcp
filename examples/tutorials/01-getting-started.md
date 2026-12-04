@@ -289,8 +289,8 @@ Check out the `/examples` directory for ready-to-run code:
 
 ### Getting Help
 
-- 📖 [Full Documentation](https://github.com/nirholas/bnbchain-mcp)
-- 🐛 [Report Issues](https://github.com/nirholas/bnbchain-mcp/issues)
+- 📖 [Full Documentation](https://github.com/Sperax/bnbchain-mcp)
+- 🐛 [Report Issues](https://github.com/Sperax/bnbchain-mcp/issues)
 - 💬 [Discord Community](https://discord.gg/your-server)
 
 ---

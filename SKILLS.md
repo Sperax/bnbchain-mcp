@@ -2,7 +2,7 @@
 name: BNB Chain MCP Server
 version: 1.0.0
 author: nich (@nichxbt)
-repository: https://github.com/nirholas/bnbchain-mcp
+repository: https://github.com/Sperax/bnbchain-mcp
 license: Apache-2.0
 categories: [blockchain, defi, trading, analytics, security, nft, cross-chain, bnb-chain, greenfield, sperax]
 networks: [bsc, opbnb, greenfield, arbitrum, ethereum, polygon, base, optimism, avalanche]

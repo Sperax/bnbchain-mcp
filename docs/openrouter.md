@@ -56,6 +56,6 @@ Ask your AI:
 
 ## Resources
 
-- [GitHub](https://github.com/nirholas/bnbchain-mcp)
+- [GitHub](https://github.com/Sperax/bnbchain-mcp)
 - [BNB Chain Docs](https://docs.bnbchain.org/)
 - [OpenRouter Docs](https://openrouter.ai/docs)

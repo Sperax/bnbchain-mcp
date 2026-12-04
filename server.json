@@ -7,17 +7,17 @@
   "authors": [
     {
       "name": "nich",
-      "url": "https://github.com/nirholas"
+      "url": "https://github.com/Sperax"
     }
   ],
   "repository": {
-    "url": "https://github.com/nirholas/bnbchain-mcp",
+    "url": "https://github.com/Sperax/bnbchain-mcp",
     "source": "github"
   },
   "version": "1.0.0",
   "links": {
-    "homepage": "https://github.com/nirholas/bnbchain-mcp",
-    "bugs": "https://github.com/nirholas/bnbchain-mcp/issues",
+    "homepage": "https://github.com/Sperax/bnbchain-mcp",
+    "bugs": "https://github.com/Sperax/bnbchain-mcp/issues",
     "npm": "https://www.npmjs.com/package/@nirholas/bnbchain-mcp"
   },
   "icons": [

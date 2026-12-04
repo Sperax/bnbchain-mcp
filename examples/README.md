@@ -17,7 +17,7 @@ This directory contains production-ready code examples and step-by-step tutorial
 
 ```bash
 # Clone the repository
-git clone https://github.com/nirholas/bnbchain-mcp.git
+git clone https://github.com/Sperax/bnbchain-mcp.git
 cd bnbchain-mcp
 
 # Install dependencies

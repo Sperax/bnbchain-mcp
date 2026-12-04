@@ -2,7 +2,7 @@
 name: BNB Chain MCP Agent Guide
 version: 1.0.0
 author: nich (@nichxbt)
-repository: https://github.com/nirholas/bnbchain-mcp
+repository: https://github.com/Sperax/bnbchain-mcp
 license: Apache-2.0
 ---
 
@@ -1037,7 +1037,7 @@ const MOCK_DATA = {
 
 ## 📚 Additional Resources
 
-- **GitHub Repository:** https://github.com/nirholas/bnbchain-mcp
+- **GitHub Repository:** https://github.com/Sperax/bnbchain-mcp
 - **Documentation:** https://bnbchain-mcp.vercel.app
 - **MCP Specification:** https://modelcontextprotocol.io
 - **Skills Reference:** [SKILLS.md](./SKILLS.md)
