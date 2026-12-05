@@ -8,14 +8,15 @@
     "bnbchain-mcp": "./build/index.js"
   },
   "scripts": {
-    "build": "tsc",
-    "dev": "ts-node src/index.ts",
+    "build": "tsup",
+    "dev": "tsx src/index.ts",
     "start": "node build/index.js",
     "start:http": "node build/index.js --http",
     "start:sse": "node build/index.js --sse",
     "test": "vitest",
     "lint": "eslint src/",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run typecheck && npm run build",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [
     "bnb",
@@ -44,22 +45,37 @@
   },
   "homepage": "https://github.com/Sperax/bnbchain-mcp#readme",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0",
-    "viem": "^2.0.0",
+    "@bnb-chain/greenfield-cosmos-types": "^0.4.0-alpha.32",
     "@bnb-chain/greenfield-js-sdk": "^2.0.0",
-    "zod": "^3.22.0"
+    "@bnb-chain/reed-solomon": "^1.1.4",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "mime": "^4.1.2",
+    "viem": "^2.0.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
-    "typescript": "^5.3.0",
-    "vitest": "^1.0.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.0.0",
     "eslint": "^8.0.0",
-    "ts-node": "^10.9.0"
+    "ts-node": "^10.9.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.3.0",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=18.0.0"
   },
   "publishConfig": {
     "access": "public"
+  },
+  "overrides": {
+    "protobufjs": "^7.6.6",
+    "fast-xml-parser": "^5.12.1",
+    "@cosmjs/stargate": "^0.39.0",
+    "@cosmjs/proto-signing": "^0.39.0",
+    "@cosmjs/tendermint-rpc": "^0.39.0"
   }
 }

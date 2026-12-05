@@ -11,8 +11,9 @@ export default defineConfig({
     lib: 'src/lib.ts',
     index: 'src/index.ts'
   },
-  format: ['esm'],
+  format: ['cjs'],
   sourcemap: true,
+  outDir: 'build',
   clean: true,
   splitting: false,
   treeshake: true,
