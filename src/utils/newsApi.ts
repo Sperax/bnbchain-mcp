@@ -11,12 +11,12 @@ export const DEFAULT_NEWS_API_URL = "https://cryptocurrency.cv"
 export const NEWS_API_ENV_VAR = "CRYPTO_NEWS_API_URL"
 
 export class NewsApiError extends Error {
-  constructor(
-    message: string,
-    readonly status?: number
-  ) {
+  readonly status?: number
+
+  constructor(message: string, status?: number) {
     super(message)
     this.name = "NewsApiError"
+    this.status = status
   }
 }
 

@@ -77,7 +77,7 @@ export const startSSEServer = async () => {
       }
     })
 
-    const PORT = process.env.PORT || 3001
+    const PORT = Number(process.env.PORT) || 3001
     const httpServer = await new Promise<Server>((resolve, reject) => {
       const listening = app.listen(PORT, security.host, () => resolve(listening))
       listening.once("error", reject)
