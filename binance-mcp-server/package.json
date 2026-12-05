@@ -64,7 +64,7 @@
     "@binance/spot": "^1.0.0",
     "@binance/staking": "^2.0.0",
     "@binance/wallet": "^2.0.1",
-    "@binance/vip-loan": "^2.0.0",
+    "@binance/vip-loan": "^10.0.12",
     "@modelcontextprotocol/sdk": "^1.11.0",
     "cors": "^2.8.5",
     "dotenv": "^16.5.0",
