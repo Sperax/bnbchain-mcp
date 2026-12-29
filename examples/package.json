@@ -1,0 +1,49 @@
+{
+  "name": "@nirholas/universal-crypto-mcp-examples",
+  "version": "1.0.0",
+  "description": "Code examples and tutorials for the Universal Crypto MCP Server",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "basic:balance": "tsx basic/token-balance-checker.ts",
+    "basic:gas": "tsx basic/gas-tracker.ts",
+    "basic:security": "tsx basic/security-scanner.ts",
+    "intermediate:portfolio": "tsx intermediate/portfolio-analyzer.ts",
+    "intermediate:swap": "tsx intermediate/swap-aggregator.ts",
+    "intermediate:market": "tsx intermediate/market-monitor.ts",
+    "advanced:agent": "tsx advanced/autonomous-agent.ts",
+    "advanced:multichain": "tsx advanced/multi-chain-tracker.ts",
+    "advanced:webhook": "tsx advanced/webhook-integration.ts",
+    "discord": "tsx integrations/discord-bot.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "chalk": "^6.0.1",
+    "cli-table3": "^0.6.3",
+    "discord.js": "^14.14.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ora": "^10.0.0",
+    "viem": "^2.27.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.7.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": {
+    "name": "nich",
+    "url": "https://x.com/nichxbt"
+  },
+  "license": "MIT"
+}

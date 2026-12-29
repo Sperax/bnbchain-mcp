@@ -1,0 +1,93 @@
+{
+  "name": "@nirholas/binance-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Binance exchange - spot trading, staking, wallet, NFT, pay, mining, and more",
+  "type": "module",
+  "main": "./build/index.js",
+  "scripts": {
+    "start": "node build/index.js",
+    "start:sse": "node build/index.js --sse",
+    "dev": "tsx watch src/index.ts",
+    "dev:sse": "tsx watch src/index.ts --sse",
+    "build": "tsc",
+    "init": "tsx src/init.ts",
+    "test": "npx @modelcontextprotocol/inspector tsx src/index.ts",
+    "test:unit": "node --test test/*.nodetest.ts"
+  },
+  "bin": {
+    "binance-mcp": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": {
+    "name": "nich",
+    "url": "https://x.com/nichxbt"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/universal-crypto-mcp"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "binance",
+    "crypto",
+    "trading",
+    "exchange",
+    "defi",
+    "web3"
+  ],
+  "dependencies": {
+    "@binance/algo": "^4.2.8",
+    "@binance/auto-invest": "^2.0.0",
+    "@binance/c2c": "^6.0.11",
+    "@binance/convert": "^6.0.13",
+    "@binance/copy-trading": "^4.0.13",
+    "@binance/crypto-loan": "^2.0.0",
+    "@binance/dual-investment": "^6.0.8",
+    "@binance/fiat": "^8.0.13",
+    "@binance/futures": "^2.0.0",
+    "@binance/gift-card": "^2.0.0",
+    "@binance/margin": "^2.0.0",
+    "@binance/mining": "^6.0.13",
+    "@binance/nft": "^4.0.0",
+    "@binance/options": "^2.0.0",
+    "@binance/pay": "^7.0.13",
+    "@binance/portfolio-margin": "^2.0.0",
+    "@binance/rebate": "^4.0.13",
+    "@binance/simple-earn": "^16.0.13",
+    "@binance/spot": "^35.0.1",
+    "@binance/staking": "^9.0.13",
+    "@binance/wallet": "^22.2.12",
+    "@binance/vip-loan": "^10.0.12",
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "chalk": "^5.3.0",
+    "figlet": "^1.8.0",
+    "fs-extra": "^11.2.0",
+    "prompts": "^2.4.2",
+    "@types/figlet": "^1.5.8",
+    "@types/fs-extra": "^11.0.4",
+    "@types/prompts": "^2.4.9",
+    "tsx": "^4.7.0",
+    "typescript": "^7.1.2"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,15 @@
+# AutoGPT Crypto MCP Plugin Requirements
+
+# Core dependencies
+aiohttp>=3.14.5
+pydantic>=2.14.4
+
+# For MCP communication
+httpx>=0.29.0
+
+# Utility libraries
+python-dotenv>=1.2.4
+
+# AutoGPT compatibility
+# Note: AutoGPT plugins are loaded by AutoGPT itself
+# Ensure you have AutoGPT installed separately
